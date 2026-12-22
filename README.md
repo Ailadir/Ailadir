@@ -1,4 +1,4 @@
-<h2>Senior Frontend Engineer</h2>
+<h2>Senior Frontend/Fullstack Engineer</h2>
 <p>
   4+ years shipping production web apps with <strong>React</strong> and <strong>Next.js</strong>, plus the range to own features end to end: <strong>Go/gRPC</strong> backends and <strong>Flutter</strong> mobile.
 </p>
